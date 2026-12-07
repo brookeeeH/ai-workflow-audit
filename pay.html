@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pay a BOAZ invoice | BOAZ LLC</title>
-  <meta name="description" content="Pay a BOAZ LLC invoice by check, ACH, or card. Card payments settle to BOAZ LLC checking. Payable to BOAZ LLC, not Brooke Holz.">
+  <meta name="description" content="Pay a BOAZ LLC invoice by check, ACH, or card. Card payments settle to BOAZ LLC checking. Payable to BOAZ LLC, not a personal account.">
   <link rel="canonical" href="https://www.boazzone.com/pay.html">
   <meta property="og:title" content="Pay a BOAZ invoice">
   <meta property="og:description" content="Pay an existing BOAZ LLC invoice. Checks and ACH to BOAZ LLC. Card checkout settles to BOAZ LLC checking.">
@@ -181,7 +181,7 @@
         <div>
           <p class="kicker">How to pay</p>
           <h2>Use the invoice number on your bill.</h2>
-          <p class="lead">Do not pay here for a new audit. <a href="index.html#signup">Request an audit</a> first. If you do not have an invoice number (BOAZ-2026-00x), email <a href="mailto:brooke@boazzone.com">brooke@boazzone.com</a>.</p>
+          <p class="lead">Do not pay here for a new audit. <a href="index.html#signup">Request an audit</a> first. If you do not have an invoice number (BOAZ-2026-00x), email <a href="mailto:contact@boazzone.com">contact@boazzone.com</a>.</p>
           <div class="ways">
             <article class="way">
               <h3>Check</h3>
@@ -226,7 +226,7 @@
           <div class="submit-row">
             <button class="button dark" type="submit" id="submit-btn">Send payment request</button>
           </div>
-          <p class="helper" id="card-note">Card checkout is not live on this page yet. Submit the form and Brooke will send a pay link that settles to BOAZ LLC checking. Processor fees may apply on card payments.</p>
+          <p class="helper" id="card-note">Card checkout is not live on this page yet. Submit the form and the team will send a pay link that settles to BOAZ LLC checking. Processor fees may apply on card payments.</p>
           <p class="helper">Phone voicemail: <a href="tel:+14027658550">(402) 765-8550</a>. Desk hours Monday–Thursday 9:00 a.m.–4:30 p.m. Central, Friday 9:00 a.m.–noon.</p>
           <p class="ok" id="ok-msg" hidden>Request sent. Watch email for ACH details or a card checkout link.</p>
           <p class="notice err" id="err-msg" hidden></p>
@@ -295,7 +295,7 @@
         }
         form.reset();
       } catch (e) {
-        err.textContent = "Could not send. Email brooke@boazzone.com with the invoice number instead.";
+        err.textContent = "Could not send. Email contact@boazzone.com with the invoice number instead.";
         err.hidden = false;
       } finally {
         btn.disabled = false;
