@@ -28,6 +28,7 @@
       "addressRegion": "NE",
       "addressCountry": "US"
     },
+    "image": "https://www.boazzone.com/assets/brooke-holz.jpg",
     "url": "https://www.boazzone.com/about.html",
     "telephone": "+1-402-765-8550",
     "knowsAbout": [
@@ -108,7 +109,22 @@
         radial-gradient(circle at 78% 20%, rgba(9,205,180,.28), transparent 25%),
         linear-gradient(120deg, #061e43 0%, #083c6e 58%, #007e8b 100%);
     }
-    .hero-copy { padding: 72px 0 64px; }
+    .hero-copy {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 200px;
+      gap: 48px;
+      align-items: center;
+      padding: 72px 0 64px;
+    }
+    .portrait {
+      width: 200px;
+      height: 200px;
+      justify-self: end;
+      object-fit: cover;
+      border-radius: 18px;
+      border: 3px solid rgba(255,255,255,.85);
+      box-shadow: 0 16px 36px rgba(0,0,0,.28);
+    }
     .eyebrow {
       margin: 0 0 18px;
       color: #9ef6e8;
@@ -118,7 +134,7 @@
       text-transform: uppercase;
     }
     h1 { margin: 0; max-width: 800px; font-size: clamp(36px, 5vw, 58px); line-height: 1.05; letter-spacing: -.04em; }
-    .hero-copy > p:not(.eyebrow) { max-width: 690px; margin: 22px 0 0; color: #e5f3f5; font-size: 19px; }
+    .hero-copy p:not(.eyebrow) { max-width: 690px; margin: 22px 0 0; color: #e5f3f5; font-size: 19px; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 28px; }
     section { padding: 72px 0; }
     .band { background: var(--wash); border-block: 1px solid var(--line); }
@@ -155,6 +171,8 @@
     @media (max-width: 860px) {
       .nav-links a:not(.nav-cta) { display: none; }
       .layout { grid-template-columns: 1fr; }
+      .hero-copy { grid-template-columns: 1fr; justify-items: start; }
+      .portrait { width: 148px; height: 148px; }
     }
     @media (max-width: 640px) {
       .wrap { width: min(100% - 30px, 1120px); }
@@ -181,13 +199,16 @@
   <main id="main">
     <section class="hero">
       <div class="hero-copy wrap">
-        <p class="eyebrow">About Brooke Holz</p>
-        <h1>I build the thing that takes the repeat work off the desk.</h1>
-        <p>I’m Brooke Holz. I live in Central City, Nebraska. This is the path that led to BOAZ.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="menu.html">See packages</a>
-          <a class="button secondary" href="index.html#signup">Request an audit</a>
+        <div>
+          <p class="eyebrow">About Brooke Holz</p>
+          <h1>I build the thing that takes the repeat work off the desk.</h1>
+          <p>I’m Brooke Holz. I live in Central City, Nebraska. This is the path that led to BOAZ.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="menu.html">See packages</a>
+            <a class="button secondary" href="index.html#signup">Request an audit</a>
+          </div>
         </div>
+        <img class="portrait" src="assets/brooke-holz.jpg" width="400" height="400" alt="Brooke Holz">
       </div>
     </section>
 
