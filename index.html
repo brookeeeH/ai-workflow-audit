@@ -224,6 +224,7 @@
     .intake textarea { min-height: 120px; resize: vertical; }
     .intake .check-row { display: flex; align-items: flex-start; gap: 10px; font-weight: 400; }
     .intake .check-row input { width: auto; min-height: 0; margin-top: 5px; }
+    .intake .form-honeypot { position: absolute; left: -10000px; width: 1px; height: 1px; min-height: 0; padding: 0; border: 0; overflow: hidden; }
     .helper { margin: 10px 0 0; color: var(--muted); font-size: 13px; }
     .submit-row { margin-top: 22px; }
 
@@ -415,6 +416,7 @@
         <form class="intake" id="audit-request" action="https://formspree.io/f/xbdverlj" method="POST">
           <input type="hidden" name="_subject" value="BOAZ Audit Request">
           <input type="hidden" name="service" value="BOAZ Audit">
+          <input class="form-honeypot" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
 
           <label for="name">Name</label>
           <input id="name" name="name" autocomplete="name" required>

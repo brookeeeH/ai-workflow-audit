@@ -114,6 +114,7 @@
     .intake label { display: block; margin: 17px 0 6px; color: var(--navy); font-weight: 750; }
     .intake label:first-of-type { margin-top: 0; }
     .intake input, .intake select { width: 100%; min-height: 45px; padding: 11px 12px; border: 1px solid #cbd7dd; border-radius: 7px; color: var(--ink); background: #fff; font: inherit; }
+    .intake .form-honeypot { position: absolute; left: -10000px; width: 1px; height: 1px; min-height: 0; padding: 0; border: 0; overflow: hidden; }
     .helper { margin: 10px 0 0; color: var(--muted); font-size: 13px; }
     .submit-row { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px; }
     .notice {
@@ -202,6 +203,7 @@
           <input type="hidden" name="_subject" value="BOAZ invoice payment request">
           <input type="hidden" name="form_type" value="invoice_pay">
           <input type="hidden" name="payable_to" value="BOAZ LLC">
+          <input class="form-honeypot" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
 
           <label for="invoice">Invoice number</label>
           <input id="invoice" name="invoice" required placeholder="BOAZ-2026-003" autocomplete="off">
