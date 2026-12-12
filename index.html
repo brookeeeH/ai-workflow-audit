@@ -21,8 +21,10 @@
     "description": "Practical websites, operations systems, and custom tools for growing businesses. Based in Central City, Nebraska.",
     "address": {
       "@type": "PostalAddress",
+      "streetAddress": "620 G Street, Suite B, Office 104",
       "addressLocality": "Central City",
       "addressRegion": "NE",
+      "postalCode": "68826",
       "addressCountry": "US"
     },
     "areaServed": "US",
@@ -189,7 +191,8 @@
     .kicker { margin: 0 0 10px; color: var(--teal); font-size: 13px; font-weight: 850; letter-spacing: .11em; text-transform: uppercase; }
     h2 { max-width: 760px; margin: 0; color: var(--navy); font-size: clamp(32px, 4vw, 48px); line-height: 1.1; letter-spacing: -.025em; }
     .lead { max-width: 790px; margin: 20px 0 0; color: var(--muted); font-size: 19px; }
-    .grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; margin-top: 38px; }
+    .grid, .soon-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; margin-top: 38px; }
+    .soon-grid { margin-top: 28px; }
     .card { padding: 28px; border: 1px solid var(--line); border-radius: 13px; background: #fff; box-shadow: 0 8px 28px rgba(8,44,92,.045); }
     .card-number { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; color: #fff; background: linear-gradient(135deg,var(--blue),var(--teal)); font-weight: 850; }
     .card h3 { margin: 18px 0 8px; color: var(--navy); font-size: 20px; }
@@ -241,7 +244,7 @@
       .hero-grid, .offer, .signup { grid-template-columns: 1fr; }
       .hero-grid { padding: 70px 0; gap: 40px; }
       .hero-card { max-width: 500px; }
-      .grid, .proof-list { grid-template-columns: 1fr; }
+      .grid, .soon-grid, .proof-list { grid-template-columns: 1fr; }
       .footer-row { align-items: flex-start; flex-direction: column; }
     }
     @media (max-width: 540px) {
@@ -285,6 +288,32 @@
           <img class="mark" src="assets/boaz-logo.jpg" alt="">
           <p><strong>Clearer systems.</strong><br>Restored capacity.</p>
         </aside>
+      </div>
+    </section>
+
+    <section class="band" id="coming">
+      <div class="wrap">
+        <p class="kicker">Coming in 2027</p>
+        <h2>In the room, on live video, and a small first run of gear.</h2>
+        <p class="lead">The office is at <a href="https://www.google.com/maps/search/?api=1&amp;query=620%20G%20Street%20Suite%20B%20Office%20104%20Central%20City%20NE%2068826">620 G Street, Suite B, Office 104, Central City, NE 68826</a>. In-person sessions start there in 2027. Each one is about how tech fits the business you already run, and where BOAZ can help.</p>
+        <p class="lead">Regular live videos will teach the same kind of lesson, and talk through the work we do for owners. A small run of BOAZ gear comes with the office and those sessions. Dates go on this page when they are set. A project still starts with the <a href="#signup">audit</a>.</p>
+        <div class="soon-grid">
+          <article class="card">
+            <span class="service-tag">In person</span>
+            <h3>Sessions at the office</h3>
+            <p>Live teaching in Central City. How tech fits your business, and how we can help.</p>
+          </article>
+          <article class="card">
+            <span class="service-tag">Live video</span>
+            <h3>Regular teaching videos</h3>
+            <p>Short lessons online, plus a plain look at the work BOAZ does for owners.</p>
+          </article>
+          <article class="card">
+            <span class="service-tag">Gear</span>
+            <h3>A small first run</h3>
+            <p>BOAZ gear for the office, the sessions, and the videos.</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -465,6 +494,7 @@
         <div class="footer-brand">BOAZ</div>
         <p>Clearer systems. Restored capacity.</p>
         <p class="footer-contact"><a href="tel:+14027658550">(402) 765-8550</a> · leave a message</p>
+        <p class="footer-address"><a href="https://www.google.com/maps/search/?api=1&amp;query=620%20G%20Street%20Suite%20B%20Office%20104%20Central%20City%20NE%2068826">620 G Street, Suite B, Office 104<br>Central City, NE 68826</a></p>
         <p>Mon–Thu 9:00 a.m.–4:30 p.m. Central · Fri 9:00 a.m.–noon · Closed Sat–Sun</p>
       </div>
       <p>© <span id="year"></span> BOAZ. Central City, Nebraska. · <a href="menu.html">Packages</a> · <a href="about.html">About</a> · <a href="pay.html">Pay an invoice</a></p>
