@@ -191,7 +191,8 @@
     .kicker { margin: 0 0 10px; color: var(--teal); font-size: 13px; font-weight: 850; letter-spacing: .11em; text-transform: uppercase; }
     h2 { max-width: 760px; margin: 0; color: var(--navy); font-size: clamp(32px, 4vw, 48px); line-height: 1.1; letter-spacing: -.025em; }
     .lead { max-width: 790px; margin: 20px 0 0; color: var(--muted); font-size: 19px; }
-    .grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; margin-top: 38px; }
+    .grid, .soon-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; margin-top: 38px; }
+    .soon-grid { margin-top: 28px; }
     .card { padding: 28px; border: 1px solid var(--line); border-radius: 13px; background: #fff; box-shadow: 0 8px 28px rgba(8,44,92,.045); }
     .card-number { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; color: #fff; background: linear-gradient(135deg,var(--blue),var(--teal)); font-weight: 850; }
     .card h3 { margin: 18px 0 8px; color: var(--navy); font-size: 20px; }
@@ -243,7 +244,7 @@
       .hero-grid, .offer, .signup { grid-template-columns: 1fr; }
       .hero-grid { padding: 70px 0; gap: 40px; }
       .hero-card { max-width: 500px; }
-      .grid, .proof-list { grid-template-columns: 1fr; }
+      .grid, .soon-grid, .proof-list { grid-template-columns: 1fr; }
       .footer-row { align-items: flex-start; flex-direction: column; }
     }
     @media (max-width: 540px) {
@@ -290,12 +291,28 @@
       </div>
     </section>
 
-    <section class="band" id="office">
+    <section class="band" id="coming">
       <div class="wrap">
-        <p class="kicker">Office</p>
-        <h2><a href="https://www.google.com/maps/search/?api=1&amp;query=620%20G%20Street%20Suite%20B%20Office%20104%20Central%20City%20NE%2068826">620 G Street, Suite B, Office 104</a></h2>
-        <p class="lead">Central City, NE 68826. Training at the office starts in 2027. In person. How tech fits into your business, and how we can help.</p>
-        <p class="lead">Live videos on a regular schedule. Teaching, and talking about the work. Merch to go with it. Dates will be posted on this page.</p>
+        <p class="kicker">Coming in 2027</p>
+        <h2>In-person teaching, live videos, and merch.</h2>
+        <div class="soon-grid">
+          <article class="card">
+            <span class="service-tag">In person</span>
+            <h3>Classes</h3>
+            <p>How tech fits into your business, and how we can help.</p>
+          </article>
+          <article class="card">
+            <span class="service-tag">Live video</span>
+            <h3>On a regular schedule</h3>
+            <p>Teaching, and talking about the work we do.</p>
+          </article>
+          <article class="card">
+            <span class="service-tag">Merch</span>
+            <h3>BOAZ gear</h3>
+            <p>Coming with the classes and the videos.</p>
+          </article>
+        </div>
+        <p class="lead">Dates will be posted here.</p>
       </div>
     </section>
 
